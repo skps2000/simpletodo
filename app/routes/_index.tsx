@@ -1,9 +1,7 @@
 import { redirect } from "@remix-run/react";
-import { nanoid } from "nanoid";
 
 export const loader = () => {
-	const id = nanoid();
-	return redirect(`/${id}`);
+	return redirect("https://shorts33.com/");
 };
 
 export default function Index() {
